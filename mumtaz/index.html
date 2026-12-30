@@ -1,18 +1,4 @@
-<!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><title>Çayman</title>
-<meta name="claude:search" content="Çayman, hikâyeli 3D tarayıcı sokak dövüşü oyunu. Kırmızı pelerinli kahraman gündüz çay ocağı işletir, alarm gelince maskesini takıp silahlı çetelerle dövüşür. Klavyeyle oynanır.">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html,body{margin:0;height:100%;overflow:hidden;background:#141b2d;color:#fff6e6;font:15px system-ui,sans-serif}
-canvas{display:block}
-.p{position:fixed;background:#141b2de6;padding:8px 12px;border-radius:8px}
-#h{top:12px;left:12px;border-left:4px solid #d7262b}#q{top:110px;left:12px;max-width:330px}
-#k{bottom:12px;left:12px;font-size:13px}#map{position:fixed;right:12px;top:12px;border:2px solid #fff6e6;border-radius:8px}
-#b{width:200px;height:10px;background:#511;margin:4px 0}#c{height:100%;background:#e5484d}
-#o{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#141b2df2;text-align:center;padding:20px}
-#o div{max-width:520px}button{font:bold 18px system-ui;padding:12px 28px;background:#d7262b;color:#fff;border:0;border-radius:8px;cursor:pointer}
-</style></head><body>
+<body>
 <div class="p" id="h"><span id="l"></span><div id="b"><div id="c"></div></div><span id="s"></span></div><div class="p" id="q"></div><canvas id="map" width="180" height="135"></canvas>
 <div class="p" id="k">Fare: bak | Sol tık yumruk/pas | K tekme | Sağ tık yalnız sahada şut (basılı tut) | WASD yürü, Shift koş, Boşluk zıpla, E etkileşim, F araç, Q ip, X takla, C siper, G tepsi, T telefon, V kamera</div>
 <div id="o"><div><h1>Çayman</h1><p id="ot">Gündüz çaycısın, alarm gelince maskeni takan Çayman. Nevzat Abi üste yardımcın.</p><button id="go">Güne başla</button></div></div>
@@ -1084,4 +1070,4 @@ const fare=onmousemove;onmousemove=e=>fare&&fare({movementX:Math.max(-120,Math.m
 const ipucu=document.createElement('div');ipucu.className='p';ipucu.style.cssText='left:50%;top:46px;transform:translateX(-50%);display:none';ipucu.textContent='Fareyi kilitlemek için ekrana tıkla';document.body.appendChild(ipucu);
 setInterval(()=>ipucu.style.display=run&&!document.pointerLockElement?'block':'none',500);
 requestAnimationFrame(loop);
-</script></body></html>
+</script>
